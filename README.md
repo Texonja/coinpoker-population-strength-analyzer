@@ -82,4 +82,5 @@ Hand histories disclose a selected subset of opponent cards. These reports descr
 
 [Changelog](CHANGELOG.md) · [Methodology and sample preparation](docs/METHODOLOGY.md)
 
-This repository has no license.
+## License
+MIT, see [LICENSE](LICENSE).
