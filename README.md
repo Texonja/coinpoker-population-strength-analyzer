@@ -4,7 +4,7 @@ Shows what opponents held when they bet or raised in each CoinPoker PLO betting 
 
 ![Presentation preview](screenshots/presentation_preview.jpg)
 
-## Example findings (included 10,000-hand sample)
+## Example findings (included 10000-hand sample)
 
 - **Triple barrel.** Cards were known for **52 of 117** eligible river bets. Of the hands shown, **26.9%** were practical nuts and **9.6%** were one pair or worse.
 - **River raise without a prior check.** Cards were known for **21 of 69** eligible raises. Of the hands shown, **47.6%** were practical nuts and **4.8%** were one pair or worse.
